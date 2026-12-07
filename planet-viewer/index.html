@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>个人心得星球</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; background: #f6f7f9; color: #1f2328; }
+    header { background: #111827; color: #fff; padding: 20px 28px; }
+    header h1 { margin: 0 0 6px; font-size: 20px; }
+    header p { margin: 0; color: #9ca3af; font-size: 13px; }
+    main { max-width: 920px; margin: 24px auto; padding: 0 16px; }
+    .card { background: #fff; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+    .tag { display: inline-block; background: #eef2ff; color: #3730a3; font-size: 12px; padding: 2px 8px; border-radius: 999px; margin-right: 6px; }
+    .meta { color: #6b7280; font-size: 12px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>个人心得星球</h1>
+    <p>本地主仓：D:\反重力\personal-insight-planet · 双备：GitHub + E:\ai-media-archive\personal_insights</p>
+  </header>
+  <main id="app">
+    <div class="card">
+      <span class="tag">系统初始化</span>
+      <h3>知识星球底座已就绪</h3>
+      <p>你每次发来的短视频灵感与学习心得会同步记录并归档，每周提炼“精华周刊 + 灵感行动”双模块。</p>
+      <div class="meta">2026-12-07 · 初始化卡片</div>
+    </div>
+  </main>
+  <script src="./data.js"></script>
+  <script>
+    if (window.PLANET_DATA && Array.isArray(window.PLANET_DATA.cards) && window.PLANET_DATA.cards.length > 0) {
+      const app = document.getElementById("app");
+      app.innerHTML = window.PLANET_DATA.cards.map(c => `
+        <div class="card">
+          ${(c.tags || []).map(t => `<span class="tag">${t}</span>`).join("")}
+          <h3>${c.title || "未命名心得"}</h3>
+          <p>${c.content || ""}</p>
+          <div class="meta">${c.date || ""} · ${c.column || "综合"}</div>
+        </div>
+      `).join("");
+    }
+  </script>
+</body>
+</html>

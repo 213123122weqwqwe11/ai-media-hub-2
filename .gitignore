@@ -1,0 +1,16 @@
+# Ignore large local media or temporary files
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+assets/raw_videos/
+assets/large_media/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.flac
+.env
+*.key
+*.pem

@@ -56,7 +56,18 @@ def find_git() -> str:
 def sync_to_github(message: str = "") -> tuple[bool, str]:
     git = find_git()
     if not (SRC_ROOT / ".git").exists():
-        return False, "尚未初始化 Git 仓库（可先在 D:\\反重力\\personal-insight-planet 执行 git init 并绑定 GitHub origin）"
+        return False, "尚未初始化 Git 仓库"
+
+    remotes = subprocess.run(
+        [git, "remote"],
+        cwd=str(SRC_ROOT),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="ignore",
+    )
+    if "origin" not in remotes.stdout.split():
+        return False, "尚未配置 GitHub 远程仓库 origin"
 
     status = subprocess.run(
         [git, "status", "--porcelain"],
@@ -71,17 +82,6 @@ def sync_to_github(message: str = "") -> tuple[bool, str]:
         subprocess.run([git, "add", "."], cwd=str(SRC_ROOT), check=True)
         subprocess.run([git, "commit", "-m", commit_msg], cwd=str(SRC_ROOT), check=True)
 
-    remotes = subprocess.run(
-        [git, "remote"],
-        cwd=str(SRC_ROOT),
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="ignore",
-    )
-    if "origin" not in remotes.stdout.split():
-        return False, "本地已提交，但尚未绑定 GitHub 远程仓库 origin"
-
     push = subprocess.run(
         [git, "push", "-u", "origin", "main"],
         cwd=str(SRC_ROOT),
@@ -92,7 +92,7 @@ def sync_to_github(message: str = "") -> tuple[bool, str]:
     )
     if push.returncode == 0:
         return True, "已推送至 GitHub"
-    return False, f"GitHub 推送失败（退出码 {push.returncode}）"
+    return False, f"GitHub 推送失败（退出码 {push.returncode}）：{push.stderr.strip()}"
 
 
 def main() -> int:

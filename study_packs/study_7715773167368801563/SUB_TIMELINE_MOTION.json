@@ -1,0 +1,233 @@
+{
+  "schema_version": "1.0-traceable-motion",
+  "purpose": "AI通用可溯源子时间轴动效蓝图（任何AI读取后可直接复刻拆解逻辑或生成/优化新视频分镜与动效）",
+  "study_id": "study_7715773167368801563",
+  "video_id": "7715773167368801563",
+  "title": "反重力额度不够？让网页端Gemini直接操控你的本地文件！ #Gemini #antigravity #ai #宝藏经验分享计划",
+  "author": "破刃",
+  "duration_sec": 73,
+  "video_form": "无口播 · 视觉交互演示 + 极简电子UI音效",
+  "exported_at": "2026-12-11 23:53:33",
+  "storage_trace": {
+    "cloud_lightweight_assets": [
+      "study_packs/study_7715773167368801563/boundary_1_lite.jpg",
+      "study_packs/study_7715773167368801563/boundary_2_lite.jpg"
+    ],
+    "local_e_drive_original_video": "E:\\ai-media-archive\\study_bundles\\study_7715773167368801563\\破刃-反重力额度不够让网页端Gemini直接操控你的本地文件! #Gemini #antigravity-7715773167368801563.mp4",
+    "note": "云端仅保留轻量文本/JSON与压缩交界图(<500KB)，高清原片冷备在本地 E 盘，可按 start_sec/end_sec 精确回溯任意帧。"
+  },
+  "hook_3s_veto_gate": {
+    "passed": true,
+    "pain_point": "Antigravity 额度不够用怎么办？（直接戳中桌面端反重力用户最大痛点）",
+    "visible_solution": "上方显眼位置紧贴给出办法：让你的网页版 Gemini 来操控你的本地电脑！",
+    "visual_anchor": "两相对立画面对比：左栏 Antigravity 0% 红标见底 vs 右栏 Gemini 网页版 100% 绿标满额（独立计算·互不消耗）",
+    "verdict_note": "痛点共鸣 + 直观对立锚点 + 显眼给解法在 3 秒内完成闭环；拆透才进入后续二创，拆不透直接放弃。"
+  },
+  "signal_lamp_rules": {
+    "red": "高危阻断 / 痛点见底 / 错误误区 / 硬拒绝（例：0%额度见底、×404、陌生请求、手搓红叉、✕拒绝）",
+    "yellow": "安全边界 / 高危人工审批 / 关键转折警示（例：OAuth2.1闸机、高危终端操作确认）",
+    "green": "通路打通 / 审批放行 / 刚需解法落地爽点（例：100%满额、HTTPS管道、Approved ✓、开源项目展开）"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "shot_id": "shot_1",
+      "name": "分镜 1 · 痛点引爆与3秒留人",
+      "time_range": "00s–05s",
+      "start_sec": 0.0,
+      "end_sec": 5.0,
+      "duration_sec": 5.0,
+      "layer1_theme": "提出最大痛点（Anti 额度不够用），第一时间给出破局办法，完成3秒留人。",
+      "layer2_visual_assets": "左右双栏对立进度条对比画面（左 Antigravity 0% 额度见底 / 右 Gemini 网页版 100% 满额充能）+ 底部“独立计算·互不消耗”胶囊。",
+      "layer3_motion_anchor": "两相比较的进度条坠落 vs 满格常亮就是核心视觉锚点。",
+      "layer3_camera_language": "强对比镜头语言：用红/绿反差具象化戳中桌面端反重力痛点，引起好奇与共鸣。",
+      "layer4_top_title": "Antigravity 额度不够用怎么办？",
+      "layer4_sub_title": "让你的网页版 Gemini 来操控你的本地电脑！",
+      "signal_fx": {
+        "red": "左栏 0% 额度见底（痛点见底）",
+        "yellow": "无",
+        "green": "右栏 100% 满额充能（破局希望）"
+      },
+      "boundary_coupling": "S1末→S2首：S1右栏绿色的 Gemini 网页版，到 S2 瞬间被框进浏览器且绿色熄灭，情绪从“有办法了”拉回“卡住了”。",
+      "sub_timelines": [
+        {
+          "sub_id": "S1-01",
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "motion_type": "dual_bar_contrast",
+          "visual_anchor": "左栏 Antigravity 进度条 72%→0% 跌空 vs 右栏 Gemini 网页版 100% 常亮",
+          "signal_color": "red_vs_green",
+          "camera_move": "静态居中强对比 + 数值递减动效",
+          "text_overlay": "Antigravity 额度不够用怎么办？ / 让你的网页版 Gemini 来操控你的本地电脑！",
+          "sound_cue": "启动底鼓 + 高频按钮弹跳音",
+          "trace_ref": "00.0s–03.0s · 3秒留人闭环核心段"
+        },
+        {
+          "sub_id": "S1-02",
+          "start_sec": 3.0,
+          "end_sec": 5.5,
+          "motion_type": "pill_highlight_pop",
+          "visual_anchor": "底部“独立计算·互不消耗”红/绿胶囊弹入强调",
+          "signal_color": "green",
+          "camera_move": "原地微脉冲聚焦，准备向 S2 状态翻转",
+          "text_overlay": "⚡ 独立计算 • 互不消耗",
+          "sound_cue": "轻微滑动切换音",
+          "trace_ref": "03.0s–05.5s · 见交界对比图1 第1行"
+        }
+      ]
+    },
+    {
+      "shot_index": 2,
+      "shot_id": "shot_2",
+      "name": "分镜 2 · 痛点加深与二次留人",
+      "time_range": "06s–11s",
+      "start_sec": 6.0,
+      "end_sec": 11.0,
+      "duration_sec": 5.0,
+      "layer1_theme": "更进一步指出实际问题（网页版碰不到本地文件），加深钩子让观众更期待解法。",
+      "layer2_visual_assets": "上方网页版（gemini.google.com 网址 + 发光 Gemini 艺术字）+ 中间大问号 ❓ + 下方小锁与观众一眼熟悉的本地文件夹图标（项目代码/本地文档/视频命令）。",
+      "layer3_motion_anchor": "中央放大的问号 ❓ 作为视觉锚点，锁死“怎么破局”的核心矛盾。",
+      "layer3_camera_language": "上下阻隔构图 + 熟悉图标共鸣 + 问号聚焦，拉满迫切想知道答案的好奇心。",
+      "layer4_top_title": "但网页版碰不到本地文件",
+      "layer4_sub_title": "被困在浏览器玻璃墙内，怎么破局？",
+      "signal_fx": {
+        "red": "隐性阻断（小锁 + 灰显本地文件）",
+        "yellow": "无",
+        "green": "无（全暗调凸显被困感）"
+      },
+      "boundary_coupling": "S2末→S3首：S2结尾放大的中央问号 ❓，在 S3 开头原地变成向下穿透的蓝色光柱起点，顶部浏览器窗口保留不动。",
+      "sub_timelines": [
+        {
+          "sub_id": "S2-01",
+          "start_sec": 5.8,
+          "end_sec": 9.0,
+          "motion_type": "in_place_state_flip",
+          "visual_anchor": "网页版 Gemini 窗口浮于上方，下方三枚熟悉本地文件夹灰显加锁",
+          "signal_color": "neutral_blocked",
+          "camera_move": "0.6s 原地淡入翻转（绿色熄灭转为暗调受阻态）",
+          "text_overlay": "但网页版碰不到本地文件",
+          "sound_cue": "低频悬疑脉冲",
+          "trace_ref": "05.8s–09.0s · 见交界对比图1 第1行右2帧"
+        },
+        {
+          "sub_id": "S2-02",
+          "start_sec": 9.0,
+          "end_sec": 11.8,
+          "motion_type": "anchor_zoom_focus",
+          "visual_anchor": "中央问号 ❓ 置于光圈中心放大脉冲",
+          "signal_color": "neutral_blocked",
+          "camera_move": "问号局部放大聚焦，为 12s 光柱原地替换蓄势",
+          "text_overlay": "被困在浏览器玻璃墙内，怎么破局？",
+          "sound_cue": "悬疑停顿 + 确认提示前奏",
+          "trace_ref": "09.0s–11.8s · 见交界对比图1 第2行左2帧"
+        }
+      ]
+    },
+    {
+      "shot_index": 3,
+      "shot_id": "shot_3",
+      "name": "分镜 3 · 整体原理大爽点（不可割裂连贯链）",
+      "time_range": "12s–36s",
+      "start_sec": 12.0,
+      "end_sec": 36.0,
+      "duration_sec": 24.0,
+      "layer1_theme": "对前两镜痛点与疑问给出完整解决方案（大爽点）：把枯燥难懂的技术原理做成形象、具体、容易理解的一体化闯关过程。",
+      "layer2_visual_assets": "云端 Gemini 遇防火墙 → 激光反向穿透连通管道（形象具体易懂）→ PIN门禁闸机与Token通行证 → MCP神经转接核心 + 本地机械臂连接（读文件/改代码/搜全文/跑终端一一点亮，注：机械臂可进一步做更具体形象）+ 敏感目录红盾隔离 + 结尾高危操作确认弹窗。",
+      "layer3_motion_anchor": "垂直光路贯通全段；01静态锁→02动态PIN闸机；02底部紫块MCP→03居中放大；四项工具依次点亮。",
+      "layer3_camera_language": "一气呵成的闯关推进镜头：每遇阻碍立刻红标→立刻给方案打通→功能逐项点亮，丝滑不割裂。",
+      "layer4_top_title": "01 内网穿透·反向修路 → 02 OAuth2.1·一次性门禁 → 03 MCP·本地机械臂",
+      "layer4_sub_title": "本地激光反向穿墙建加密HTTPS管道 / 拦截陌生请求·本机PIN审批用完即毁 / 标准化工具调用+敏感目录红盾硬隔离",
+      "signal_fx": {
+        "red": "×404 找不到设备 / 陌生请求拦截 / 敏感目录红盾隔离 / ✕ 拒绝",
+        "yellow": "OAuth 2.1 激光安检闸机 / 高危终端操作确认：✓允许 / ✕拒绝（引出下文现成方案）",
+        "green": "加密 HTTPS 管道打通 / Approved ✓ Token 通行证 / ✓ 允许"
+      },
+      "boundary_coupling": "S3内部两处交界均为锚点原地进化（锁→闸机、紫块MCP居中放大）；S3末→S4首：黄标高危确认与红标✕拒绝自然引出“别自己手搓”。",
+      "sub_timelines": [
+        {
+          "sub_id": "S3-01",
+          "start_sec": 12.0,
+          "end_sec": 19.5,
+          "motion_type": "laser_tunnel_pierce",
+          "visual_anchor": "问号原地变垂直蓝光柱 → 遇防火墙弹红标 ×404 → 激光反向穿透打通 HTTPS 加密管道",
+          "signal_color": "red_to_green",
+          "camera_move": "12–14s 红框微推镜聚焦，随后垂直光路向下延展",
+          "text_overlay": "01 内网穿透 · 反向修路（本地激光反向穿墙，建立加密HTTPS管道）",
+          "sound_cue": "14s 警示音 → 17s 穿透确认音",
+          "trace_ref": "12.0s–19.5s · 见交界对比图1 第2-3行"
+        },
+        {
+          "sub_id": "S3-02",
+          "start_sec": 19.8,
+          "end_sec": 27.5,
+          "motion_type": "vertical_dolly_and_morph",
+          "visual_anchor": "防火墙锁原地变形为黄标 OAuth 2.1 门禁闸机 → 拦截红标陌生请求 → 绿标 Approved ✓ Token 通行",
+          "signal_color": "yellow_red_green",
+          "camera_move": "19.8–20.2s 贝塞尔缓入缓出纵向推镜，进入后平稳停驻",
+          "text_overlay": "02 OAuth 2.1 · 一次性门禁（拦截陌生请求·本机PIN审批用完即毁）",
+          "sound_cue": "20s 推进音 → 26s 审批通过双脉冲音",
+          "trace_ref": "19.8s–27.5s · 见交界对比图1 第3行 & 图2 第4行"
+        },
+        {
+          "sub_id": "S3-03",
+          "start_sec": 27.8,
+          "end_sec": 36.8,
+          "motion_type": "vertical_dolly_sequential_lit",
+          "visual_anchor": "紫块 MCP 神经转接核心居中放大 → 本地机械臂依次点亮 读文件/改代码/搜全文/跑终端 + 敏感目录红盾隔离 → 结尾弹黄标高危操作确认",
+          "signal_color": "red_yellow_green",
+          "camera_move": "27.8–28.3s 纵向推镜居中放大，34s 三文件夹红盾依次圈选，36s 黄标弹窗锁定",
+          "text_overlay": "03 MCP · 本地机械臂（标准化工具调用+敏感目录红盾硬隔离） / 高危终端操作确认：✓允许 / ✕拒绝",
+          "sound_cue": "33–34s 连续圈选滴答 → 37s 轻微警示弹出音",
+          "trace_ref": "27.8s–36.8s · 见交界对比图2 第4-5行"
+        }
+      ]
+    },
+    {
+      "shot_index": 4,
+      "shot_id": "shot_4",
+      "name": "分镜 4 · 6秒极短闭环小爽点",
+      "time_range": "37s–43s",
+      "start_sec": 37.0,
+      "end_sec": 43.0,
+      "duration_sec": 6.0,
+      "layer1_theme": "具体解法：别手搓，直接用开源项目（6秒极短闭环，快速给干货不拖泥带水）。",
+      "layer2_visual_assets": "先用粗红叉覆盖“手搓脚本/手搓OAuth”指出错误 → 紧接着切换 GitHub 开源项目 gemination 绿框卡片，内置能力（OAuth2.1 + 12个本地工具 + 白名单沙盒）逐项展开。",
+      "layer3_motion_anchor": "红叉否决 → 绿框逐条展开（从指错到给答案仅6秒，每秒都是干货）。",
+      "layer3_camera_language": "问题/误区直指 → 立刻给方案的极短反转节奏（小爽点），后续配置与避坑均复用此套路。",
+      "layer4_top_title": "别手搓，直接用开源项目",
+      "layer4_sub_title": "gemination · 专为 Gemini 网页端打造",
+      "signal_fx": {
+        "red": "粗红叉直接否决“手搓脚本”误区",
+        "yellow": "无",
+        "green": "gemination 开源项目绿框卡片与功能逐项展开"
+      },
+      "boundary_coupling": "S4末→后续：从“别手搓直接用开源项目”顺滑进入“填完地址密钥留空”与“双避坑实测”短闭环。",
+      "sub_timelines": [
+        {
+          "sub_id": "S4-01",
+          "start_sec": 37.0,
+          "end_sec": 39.5,
+          "motion_type": "red_cross_veto",
+          "visual_anchor": "粗红叉 ✕ 直接覆盖“手搓脚本 / 手搓 OAuth”",
+          "signal_color": "red",
+          "camera_move": "干脆利落打叉否决误区（2.5秒极速完成）",
+          "text_overlay": "别手搓，直接用开源项目",
+          "sound_cue": "短促否决警示音",
+          "trace_ref": "37.0s–39.5s · 见交界对比图2 第5行右2帧"
+        },
+        {
+          "sub_id": "S4-02",
+          "start_sec": 39.5,
+          "end_sec": 43.5,
+          "motion_type": "green_card_stack_expand",
+          "visual_anchor": "GitHub 开源项目 gemination 绿框卡片滑入并逐项展开三层内置能力",
+          "signal_color": "green",
+          "camera_move": "卡片自下而上顺滑展开，43s 留 1.5s 静帧锚点供截图",
+          "text_overlay": "gemination · 专为 Gemini 网页端打造（内置 OAuth2.1 + 12个本地工具 + 白名单沙盒）",
+          "sound_cue": "解锁展开音 + 充能完成音",
+          "trace_ref": "39.5s–43.5s · 见交界对比图2 第6行左2帧"
+        }
+      ]
+    }
+  ]
+}
